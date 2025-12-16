@@ -1,0 +1,16 @@
+{
+  "info": { "name": "Order Execution Engine" },
+  "item": [
+    {
+      "name": "Execute Order",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:3000/api/orders/execute",
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"tokenIn\": \"SOL\", \"tokenOut\": \"USDC\", \"amount\": 1 }"
+        }
+      }
+    }
+  ]
+}
